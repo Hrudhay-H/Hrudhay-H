@@ -1,116 +1,59 @@
-[](https://capsule-render.vercel.app/api?type=rect&color=0:101820,50:182A3A,100:101820&height=190&section=header&text=HRUDHAY%20H&fontSize=58&fontColor=F4F1E8&fontAlignY=42&desc=building%20systems%20that%20think%2C%20scale%20%26%20ship.&descSize=15&descAlignY=68&descColor=C8D5DF)
 
-### AI / ML Engineer · Full-Stack Developer · Systems Thinker
+<div align="center">
+    <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*0N8CVKix7OGfBDsgh9DzrQ.gif" alt="MasterHead" />
+    <h1>Hi 👋, I'm Hrudhay H</h1>
+    <h3>Passionate CS-Major Undergraduate</h3>
+    <img alt="Coding" width="400" src="https://raw.githubusercontent.com/gist/vininjr/d29bb07bdadb41e4b0923bc8fa748b1a/raw/88f20c9d749d756be63f22b09f3c4ac570bc5101/programming.gif">
+    <br><br>
+  
 
-GitHub
+   <p>🔭 I’m currently working on <strong>CuraVault and Funded projects</strong></p>
+   <p>🌱 I’m currently learning <strong>Machine Learning using Python and DSA</strong></p>
+   <p>📫 How to reach me: <strong>trustmeiamhrudhay@gmail.com</strong></p>
+    
+   <h3>Connect with me:</h3>
+    <p>
+        <a href="https://twitter.com/hrudhay__h" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="hrudhay__h" height="30" width="40" /></a>
+        <a href="https://linkedin.com/in/hrudhay-h" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hrudhay-h" height="30" width="40" /></a>
+        <a href="https://instagram.com/hrudhay.fr" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hrudhay.fr" height="30" width="40" /></a>
+        <a href="https://www.leetcode.com/hrudhay h" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="hrudhay h" height="30" width="40" /></a>
+    </p>
 
-LinkedIn
+   <h3>Languages and Tools:</h3>
+   <p>
+        <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/></a>
+        <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
+        <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
+        <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
+        <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a>
+        <a href="https://www.framer.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/></a>
+        <a href="https://cloud.google.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/></a>
+        <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
+        <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
+        <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a>
+        <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
+        <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>
+        <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a>
+        <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/2101px-Adobe_XD_CC_icon.svg.png" alt="xd" width="40" height="40"/></a>
+    </p>
+<div align="center">
 
-LeetCode
+# 📊 GitHub Stats
 
----
+![](https://github-readme-stats.vercel.app/api?username=Hrudhay-H&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=Hrudhay-H&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Hrudhay-H&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-```
-hrudhay@devbox:~$ whoami
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-> computer science undergraduate at P.E.S. College of Engineering
-> building across AI/ML, backend engineering and cloud-native systems
-> interested in turning research ideas into useful, deployable products
-> currently exploring agentic workflows, MLOps, RAG and computer vision
-
-hrudhay@devbox:~$ ls ./interests
-
-ai-agents/   mlops/   backend-systems/   computer-vision/
-rag/         cloud/   devops/            system-design/
-```
-
-## `01 / things i'm building`
-
-| **Vyaapti**
-**Intelligent cold-chain logistics**
-A digital-twin approach to making supply chains more visible, efficient and resilient. Focused on shipment intelligence, delay analysis and sustainability insights.
-`React` `TypeScript` `FastAPI` `Firebase` `Data Analytics` | **PURAIR**
-**AI + IoT for poultry operations**
-A smart poultry monitoring and egg-production forecasting project combining sensor data, environmental signals and time-series ML.
-`ESP32` `Python` `TensorFlow` `IoT` `LSTM` |
-| --- | --- |
-| **Sherlock AI Agent**
-**Agentic research and investigation**
-An AI-agent project exploring structured research workflows and multi-step problem solving.
-`Python` `LLMs` `AI Agents` | **Applied AI & engineering**
-I also work on backend modules, LLM-powered workflows, computer-vision experiments and tools that connect AI capabilities to practical applications.
-`Python` `APIs` `Cloud` `Automation` |
-
-## `02 / currently exploring`
-
-- **Agentic AI** — tool-using agents, orchestration, memory and reliable workflows
-- **MLOps** — model evaluation, deployment, monitoring and reproducibility
-- **Applied ML** — computer vision, time-series forecasting and model experimentation
-- **Backend & cloud** — APIs, serverless workflows, distributed systems and deployment
-
-## `03 / experience & community`
-
-- **AI Intern — Government of Karnataka, AI Cell:** computer-vision model development, fine-tuning, dataset preparation and evaluation.
-- **Student Branch Chair — IEEE PESCE:** leading student-branch initiatives, technical events and community building.
-- **AI/ML Lead — GDG PESCE:** helping build a campus developer community around practical AI/ML.
-- **Business Analyst Intern — E2E Management Services:** worked with Excel, SQL, Python and Power BI for data analysis and reporting.
-
-## `04 / toolbox`
-
-**Languages**
-
-Python
-
-C
-
-C++
-
-JavaScript
-
-TypeScript
-
-SQL
-
-**AI / ML & Data**
-
-TensorFlow
-
-scikit-learn
-
-Pandas
-
-NumPy
-
-**Development & Infrastructure**
-
-React
-
-Node.js
-
-FastAPI
-
-Firebase
-
-AWS
-
-Docker
-
-Git
-
-Linux
-
-## `05 / github activity`
-
-[](https://github-readme-stats.vercel.app/api?username=Hrudhay-H&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3&icon_color=7AA2F7&rank_icon=github)
-
-[](https://github-readme-stats.vercel.app/api/top-langs/?username=Hrudhay-H&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3)
-
-[](https://github-readme-streak-stats.herokuapp.com/?user=Hrudhay-H&hide_border=true&background=0D1117&ring=7AA2F7&fire=E6A85C&currStreakLabel=E6EDF3&sideLabels=9DA7B3&dates=6E7681)
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Hrudhay-H&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 
-**have an interesting problem to solve? let’s build something.**
+[![](https://visitcount.itsvg.in/api?id=Hrudhay-H&icon=5&color=0)](https://visitcount.itsvg.in)
 
-LinkedIn · LeetCode · GitHub
+</div>
 
-Designed with intent. Built with curiosity. Shipped with care.
+
